@@ -8,7 +8,7 @@ English · [简体中文](README.zh-CN.md)
 
 > Turn the last 24 hours of first-hand AI news into verified, heat-ranked newspaper-style clippings in multiple visual styles — ready to publish on Xiaohongshu, WeChat Official Accounts, and landscape cards.
 
-![Five editorial styles](screenshots/styles.png)
+![Five editorial styles](screenshots/styles.png?v=2)
 
 ## Why use it — Three Highlights
 
@@ -56,7 +56,7 @@ For Xiaohongshu it also writes ready-to-post copy: **title (≤20 characters, a 
 
 | Xiaohongshu cover | WeChat header | Landscape cover |
 |---|---|---|
-| ![Xiaohongshu](screenshots/channel-xiaohongshu.png) | ![WeChat](screenshots/channel-wechat.png) | ![Landscape](screenshots/channel-landscape.png) |
+| ![Xiaohongshu](screenshots/channel-xiaohongshu.png?v=2) | ![WeChat](screenshots/channel-wechat.png) | ![Landscape](screenshots/channel-landscape.png) |
 
 ## Quick Start
 

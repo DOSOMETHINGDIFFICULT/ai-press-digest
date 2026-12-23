@@ -38,7 +38,7 @@ Five editorial styles and three cover compositions (AI lettering left / artwork 
 | **Miro** | White canvas, canary yellow, colorful sticky-note cards | Collaboration / business |
 | **Figma** | Monospace labels, lime block, pastel color blocks | Design / creators |
 
-The cover composition can be switched between `ai-left` (AI lettering left + artwork right), `ai-right` (artwork left + AI lettering right) and `full` (full-bleed artwork, no large AI lettering), with keywords and a category index; inner pages include an index and story cards. The demo covers use different illustrations and compositions. Optionally gather an art direction from a design-inspiration MCP (such as Godly) or web search, then generate an original cover illustration; reference images are never reused.
+The cover composition can be switched between `ai-left` (AI lettering left + artwork right), `ai-right` (artwork left + AI lettering right) and `full` (full-bleed artwork, no large AI lettering), with keywords and a category index; inner pages include an index and story cards. The demo covers use different original illustrations. Optionally gather an art direction from a design-inspiration MCP (such as Godly) or web search, then generate an original cover illustration; reference images are never reused.
 
 ![Story cards](screenshots/story-body.png)
 

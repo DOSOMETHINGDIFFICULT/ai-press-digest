@@ -8,7 +8,7 @@
 
 > 把过去 24 小时的一手 AI 资讯，自动核验、按热度排序，排版成多种风格的报刊剪报（封面构图与插画每期自由切换），一键分发到小红书、微信公众号和横版图卡。
 
-![五种风格封面](screenshots/styles.png)
+![五种风格封面](screenshots/styles.png?v=2)
 
 ## 为什么选它 —— 三大亮点
 
@@ -56,7 +56,7 @@
 
 | 小红书封面 | 公众号头图 | 横版封面 |
 |---|---|---|
-| ![小红书](screenshots/channel-xiaohongshu.png) | ![公众号](screenshots/channel-wechat.png) | ![横版](screenshots/channel-landscape.png) |
+| ![小红书](screenshots/channel-xiaohongshu.png?v=2) | ![公众号](screenshots/channel-wechat.png) | ![横版](screenshots/channel-landscape.png) |
 
 ## 快速开始
 

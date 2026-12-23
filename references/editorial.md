@@ -62,6 +62,7 @@ Use a natural Chinese factual headline retaining important model/company names a
   "xhs_summary": "1–2 句总结本期看点（可选）",
   "cover_image": "本期新生成的原创插画本地路径",
   "cover_variant": "full",
+  "inspiration": [{"source": "Godly", "url": "https://godly.design/website/example", "direction": "dark grid, electric blue, oversized sans"}],
   "stories": [
     {
       "heat": 95,
@@ -84,7 +85,18 @@ Use a natural Chinese factual headline retaining important model/company names a
 }
 ```
 
-Use a short factual cover headline (about 14–26 Chinese characters) and story short titles (about 12–26 Chinese characters). `window` contains the exact rolling interval and `published_at` is the verified original timestamp with offset. `published` retains the date intended for display. Paragraphs should contain substantive details; for a long subject budget a second card, with a maximum of two. Use 6–10 editorial keywords in `cover_keywords` when fewer or more useful terms are present across stories; otherwise the renderer derives them. Each platform uses the same stories and source attributions. `heat` stays private and never appears in a layout; `render.py` sorts stories by `heat` descending, breaking ties by newer `published_at`. `xhs_title` is an attention-grabbing Xiaohongshu title of at most 20 characters (a rhetorical question is allowed, with no prefix or date suffix). `xhs_summary` is a 1–2 sentence takeaway for the whole issue. The Xiaohongshu export writes `xiaohongshu-copy.txt`: the title first, then the date and coverage, then the summary, then a numbered speed-read of every short title. `cover_variant` selects the cover feature composition: `ai-left` (AI lettering panel left, artwork right), `ai-right` (artwork left, AI lettering right) or `full` (full-bleed artwork, no large lettering panel); when absent the renderer picks randomly. Rotate compositions and freshly generated artwork across issues so covers do not always show the same large AI panel.
+Use a short factual cover headline (about 14–26 Chinese characters) and story short titles (about 12–26 Chinese characters). `window` contains the exact rolling interval and `published_at` is the verified original timestamp with offset. `published` retains the date intended for display. Paragraphs should contain substantive details; for a long subject budget a second card, with a maximum of two. Use 6–10 editorial keywords in `cover_keywords` when fewer or more useful terms are present across stories; otherwise the renderer derives them. Each platform uses the same stories and source attributions. `heat` stays private and never appears in a layout; `render.py` sorts stories by `heat` descending, breaking ties by newer `published_at`. `xhs_title` is an attention-grabbing Xiaohongshu title of at most 20 characters (a rhetorical question is allowed, with no prefix or date suffix). `xhs_summary` is a 1–2 sentence takeaway for the whole issue. The Xiaohongshu export writes `xiaohongshu-copy.txt`: the title first, then the date and coverage, then the summary, then a numbered speed-read of every short title. `cover_variant` selects the cover feature composition: `ai-left` (AI lettering panel left, artwork right), `ai-right` (artwork left, AI lettering right) or `full` (full-bleed artwork, no large lettering panel); when absent the renderer picks randomly. Rotate compositions and freshly generated artwork across issues so covers do not always show the same large AI panel. `inspiration` is an optional private record of reference sources and the extracted art direction; it is never rendered.
+
+## Cover inspiration
+
+Before generating a cover illustration, gather an art direction from design-inspiration sources using the topic keywords:
+
+- Prefer an available inspiration MCP tool, such as `godly` with its search, detail and image-view tools.
+- If no MCP is available, run `python scripts/inspire.py --keywords "<topic words>" --output <RUN>/inspiration.json`, or search Dribbble, Awwwards, Pinterest, Mobbin and Godly through the browser.
+- Open 2–4 references and extract a short art direction: composition, palette, lighting, texture, mood and one reusable visual motif. Record the source URLs and the direction privately under `inspiration`.
+- Do not copy, hotlink, download or embed reference screenshots in an issue. Reference art only sets the direction; generate a new original illustration from it, using an image-generation tool when available or a programmatic fallback.
+
+The published cover must be original artwork and must not reproduce a third-party work.
 
 ## Visual and distribution direction
 
